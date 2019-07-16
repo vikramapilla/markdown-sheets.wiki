@@ -17,12 +17,16 @@ There are few electronics shops in Magdeburg (_eg: Saturn, MediaMarkt_). General
 
 Hence, I recommend buying the device online (a few of them below) rather than shops.
 
-* Notebooks Billiger - https://www.notebooksbilliger.de
+* [Notebooks Billiger](https://www.notebooksbilliger.de)
 
-* Otto - https://www.otto.de
+> _To check their campus offers (only for academia members) click [here.](https://www.notebooksbilliger.de/studentenprogramm)_
 
-* Dell - https://www.dell.com/de-de/shop/scc/sc/laptops?~ck=mn
+* [Otto](https://www.otto.de)
+> _You get a 5% discount on your first order._
 
+* [Dell](https://www.dell.com/de-de/shop/scc/sc/laptops?~ck=mn)
+
+* [Lenovo](https://www.lenovo.com/de/de/laptops/c/LAPTOPS)
 
 ### 4. Can I get a laptop from the university?
 Yes, but only for one month. The laptop will only be good enough for browsing and reading documents. You can opt for this service by filling out a form in the University's IT Center. 
