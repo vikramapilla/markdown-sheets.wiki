@@ -3,7 +3,7 @@ This document is for the new DKE students at OvGU. In this document, you will fi
 
 ### Introduction
 
-For any course that you choose, there would be prerequisites. If you have already gained these skills, you are better prepared when you are attending a particular course. For most of the courses here, _**Mathematics**_ and **_Programming_** are generally the prerequisites. 
+For any course that you choose, there would be prerequisites. If you have already gained these skills, you are better prepared when you are attending a particular course. For most of the courses _(Eg: Machine Learning, Information Retrieval, etc.)_ here, _**Mathematics**_ and **_Programming_** are generally the prerequisites. 
 
 * In _**Mathematics**_ - you must have an understanding of _Linear Algebra, Probability and Statistics_, and _Calculus_. 
 * In _**Programming**_ - it is important that you know the concepts of _Algorithms and Data Structures_, and _Object-Oriented Programming_.
