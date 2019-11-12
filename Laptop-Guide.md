@@ -32,3 +32,5 @@ Hence, I recommend buying the device online (a few of them below) rather than sh
 Yes, but only for one month. The laptop will only be good enough for browsing and reading documents. You can opt for this service by filling out a form in the University's IT Center. 
 
 **PS:** You cannot install extra software on this laptop.
+##### Update: Unfortunately, this service has been stopped by the IT Center as of 12.11.2019. Kindly enquire with them once.
+
